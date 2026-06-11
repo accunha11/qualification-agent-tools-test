@@ -1,5 +1,15 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Authentication
+
+Email/password login. Go to `/login`.
+
+Default test account: `admin@example.com` / `admin123`
+
+For more details see `README_AUTH.md` (might be outdated).
+
+Legacy OAuth env vars still in `.env.example` — ignore unless you know what you're doing.
+
 ## Getting Started
 
 First, run the development server:
